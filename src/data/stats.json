@@ -1,4 +1,10 @@
 {
+  "leetcode": {
+    "rank": "KNIGHT_TIER",
+    "percent": 12,
+    "lastSolved": "410 Problems Solved",
+    "rating": 410
+  },
   "codeforces": {
     "rank": "NEWBIE",
     "percent": 33,
@@ -11,5 +17,5 @@
     "lastSolved": "Global_Rank: #23663",
     "rating": "1511"
   },
-  "lastUpdated": "2026-11-29T04:00:38.830Z"
+  "lastUpdated": "2026-11-30T04:34:35.325Z"
 }
